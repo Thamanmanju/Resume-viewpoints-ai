@@ -1,0 +1,17 @@
+[project]
+name = "resume-insights-ai"
+version = "1.0.0"
+description = "AI-powered resume analysis and job description matching"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.68.0",
+    "python-docx>=1.1.2",
+    "python-dotenv>=1.0.1",
+    "pypdf>=5.3.0",
+    "streamlit>=1.41.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
